@@ -1,0 +1,37 @@
+Méthodologie :
+
+Modèle de nuages construit à partir de l'article et du CCSN v2 : entrainé sur mon PC :
+Obtenir CloudNet comme ça. Modèle de prédiction de nuages.
+
+
+
+-> établir un critère à partir de l'observation des nuages sur une journée, sur les perturbations à venir.
+
+Si cirrus + cirrostratus sur 24h :
+->alors noter le jour 
+
+Pour une journée : sélectionner 5 images : 10h00, 12h00, 14h00 et 16h00.
+->si un des 5 comportent des cirrus+cs avec une probabilité >90%
+->enregistrer la date dans un tableau. 
+
+Prendre l'ensemble des précipitations sur le massif du mont blanc sur printemps + été (novembre-mars : période des fronts chauds pouvant arriver).
+algo qui repère les fronts chauds 
+
+Comparer les dates de précipitation et les dates de cirrus+cirrostratus. 
+
+
+
+A faire : 
+
+Sortir les jours avec 
+
+
+
+
+
+Architecture : 
+
+1 - Notebook Webcam_Scrapping
+2- Notebook Traitement Webcam Data -> créer les fichiers _haut.jpg
+3- DisplayModel -WebcamData : applique le modèle à des crops de l'image (division de l'image de la webcam pour estimer chaque jour quel type de nuage est dominant. 
+4 - Pluie_station_vs_nuages : donne 

@@ -1,0 +1,23 @@
+# Données volumineuses
+*.nc
+*.tif
+*.grib
+*.grb
+*.jpg
+*.keras
+*.tflite
+*.gtif
+
+# Environnements Python
+venv/
+.venv/
+__pycache__/
+
+# Fichiers temporaires
+*.log
+*.tmp
+.ipynb_checkpoints/
+
+# Données personnelles ou sensibles
+.env
+config_secret.py
