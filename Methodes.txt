@@ -21,10 +21,6 @@ Comparer les dates de précipitation et les dates de cirrus+cirrostratus.
 
 
 
-A faire : 
-
-Sortir les jours avec 
-
 
 
 
@@ -35,3 +31,15 @@ Architecture :
 2- Notebook Traitement Webcam Data -> créer les fichiers _haut.jpg
 3- DisplayModel -WebcamData : applique le modèle à des crops de l'image (division de l'image de la webcam pour estimer chaque jour quel type de nuage est dominant. 
 4 - Pluie_station_vs_nuages : donne 
+
+
+
+
+
+Critères pour repérer l'annonce d'un front :
+Detecter une augmentation de Cirrus ET cirrostratus entre J et J+1.
+On fixe J.
+On regarde les précipitations sur la fenetre 24h/36h.
+Affiche un graphe avec les précipitations et les fenêtres ou il  y aeu augmentation cirrus et cirrostratus entre J et J+1. 
+
+Affiche une corrélation entre le jour J ou il y a eu augmentation de Cirrus ET cirrostratus entre J et J+1 et présence de pluie dans les 24/36h. 
