@@ -1,0 +1,255 @@
+date;types_nuages;details
+2025-09-01;Ac;Ac (x35, max 99%, 08h,10h,12h,14h,16h)
+2025-09-02;Ac,Cs,Ct;"Ac (x7, max 100%, 10h,12h,14h,16h); Cs (x1, max 97%, 10h); Ct (x8, max 100%, 08h,10h,12h)"
+2025-09-03;Ct;Ct (x14, max 100%, 08h,10h,12h,14h,16h,18h)
+2025-09-04;Ac,Ct,Sc;"Ac (x26, max 100%, 08h,10h,14h,16h,18h); Ct (x2, max 100%, 12h); Sc (x2, max 97%, 10h,12h)"
+2025-09-05;Ac,Ct;"Ac (x9, max 99%, 08h,10h,12h,14h); Ct (x13, max 100%, 08h,10h,12h,14h,16h,18h)"
+2025-09-06;Ac,Cs,Ct;"Ac (x9, max 100%, 08h,10h,14h,16h); Cs (x1, max 99%, 16h); Ct (x10, max 100%, 08h,10h,12h,16h,18h)"
+2025-09-07;Ac,Ct;"Ac (x5, max 100%, 08h,16h,18h); Ct (x16, max 100%, 08h,10h,12h,14h,16h)"
+2025-09-08;Ac;Ac (x36, max 100%, 08h,10h,12h,14h,16h,18h)
+2025-09-09;Ac;Ac (x16, max 100%, 08h,10h,12h,14h,16h,18h)
+2025-09-10;Ac;Ac (x38, max 98%, 08h,10h,12h,14h,16h)
+2025-09-11;Ac,Ct;"Ac (x4, max 98%, 08h,10h,16h); Ct (x24, max 100%, 08h,10h,12h,14h,16h,18h)"
+2025-09-12;Ac,Ct,Sc;"Ac (x10, max 99%, 08h,10h,12h,14h,16h,18h); Ct (x4, max 99%, 08h,10h,12h); Sc (x1, max 99%, 18h)"
+2025-09-13;Ac;Ac (x31, max 99%, 08h,10h,14h,16h,18h)
+2025-09-14;Ac;Ac (x34, max 98%, 10h,12h,14h,16h,18h)
+2025-09-15;Ac,Ct;"Ac (x18, max 98%, 08h,10h,12h,14h,18h); Ct (x3, max 99%, 10h)"
+2025-09-16;Ac,Ct;"Ac (x13, max 99%, 08h,12h,14h,16h,18h); Ct (x4, max 100%, 08h,10h)"
+2025-09-17;Ac,Ct,Sc;"Ac (x9, max 100%, 08h,10h,12h,14h,16h,18h); Ct (x4, max 100%, 14h,16h,18h); Sc (x1, max 95%, 16h)"
+2025-09-18;Ac,Ct;"Ac (x5, max 100%, 08h,10h,16h); Ct (x13, max 100%, 08h,10h,12h,14h,16h,18h)"
+2025-09-19;Ac,Ct;"Ac (x7, max 100%, 08h,10h,16h,18h); Ct (x5, max 99%, 08h,10h,14h,16h)"
+2025-09-20;Ac,Ct;"Ac (x11, max 100%, 08h,12h,14h,16h,18h); Ct (x9, max 100%, 08h,10h,12h,14h,18h)"
+2025-09-21;Ac;Ac (x24, max 100%, 08h,10h,12h,14h,18h)
+2025-09-22;Ac,Ct,Sc;"Ac (x24, max 99%, 10h,12h,14h,18h); Ct (x2, max 100%, 18h); Sc (x1, max 96%, 18h)"
+2025-09-23;Ac,Ct;"Ac (x20, max 100%, 08h,10h,12h,14h,16h,18h); Ct (x3, max 100%, 08h,14h,16h)"
+2025-09-24;Ac,Ct;"Ac (x26, max 98%, 10h,12h,14h,16h,18h); Ct (x2, max 99%, 08h)"
+2025-09-25;Ac,Ct;"Ac (x5, max 99%, 10h,16h,18h); Ct (x9, max 100%, 08h,10h,12h,14h,16h)"
+2025-09-26;Ac,Ct;"Ac (x38, max 98%, 10h,12h,14h,16h,18h); Ct (x2, max 98%, 08h)"
+2025-09-27;Ac,Ct;"Ac (x2, max 100%, 12h,16h); Ct (x12, max 100%, 08h,10h,12h,14h,16h,18h)"
+2025-09-28;Ac,Ct,Sc;"Ac (x9, max 100%, 08h,10h,12h,14h,16h,18h); Ct (x3, max 100%, 08h,12h); Sc (x5, max 100%, 14h,16h,18h)"
+2025-09-29;Ac,Cs,Ct;"Ac (x4, max 99%, 08h,16h); Cs (x1, max 97%, 16h); Ct (x12, max 100%, 08h,10h,12h,14h,18h)"
+2025-09-30;Ac,Ct;"Ac (x13, max 100%, 08h,10h,12h,14h,16h); Ct (x2, max 100%, 14h,18h)"
+2025-10-01;Ac,Ct;"Ac (x5, max 99%, 08h,14h,18h); Ct (x17, max 100%, 08h,10h,12h,14h,16h,18h)"
+2025-10-02;Ac,Ct;"Ac (x3, max 99%, 08h); Ct (x15, max 100%, 08h,10h,12h,14h,16h,18h)"
+2025-10-03;Ac,Ct,Sc;"Ac (x18, max 100%, 08h,10h,12h,14h,16h,18h); Ct (x2, max 99%, 08h,18h); Sc (x2, max 99%, 12h)"
+2025-10-04;Ac,Ct;"Ac (x31, max 98%, 10h,12h,14h,16h,18h); Ct (x3, max 99%, 08h)"
+2025-10-05;Ac,Ct;"Ac (x2, max 100%, 14h,16h); Ct (x17, max 100%, 10h,12h,14h,16h,18h)"
+2025-10-06;Ac,Ct;"Ac (x3, max 99%, 08h,12h); Ct (x12, max 100%, 08h,10h,12h,14h,16h,18h)"
+2025-10-07;Ac,Ct,Sc;"Ac (x9, max 100%, 08h,10h,12h,14h,16h); Ct (x4, max 98%, 08h,16h,18h); Sc (x1, max 96%, 14h)"
+2025-10-08;Ac,Ct;"Ac (x29, max 100%, 08h,10h,12h,14h,16h,18h); Ct (x4, max 97%, 08h,12h,16h)"
+2025-10-09;Ac,Ct;"Ac (x8, max 100%, 08h,10h,12h,16h,18h); Ct (x8, max 99%, 08h,12h,14h,16h,18h)"
+2025-10-10;Ac,Ct;"Ac (x6, max 100%, 08h,14h,18h); Ct (x5, max 100%, 10h,12h,14h)"
+2025-10-11;Ac,Ct;"Ac (x3, max 100%, 08h); Ct (x12, max 100%, 10h,12h,14h,16h,18h)"
+2025-10-12;Ac,Ct;"Ac (x6, max 100%, 08h,16h,18h); Ct (x14, max 100%, 10h,12h,14h,16h,18h)"
+2025-10-13;Ac,Ct;"Ac (x5, max 100%, 08h,18h); Ct (x16, max 100%, 10h,12h,14h,16h,18h)"
+2025-10-14;Ac,Ct;"Ac (x7, max 100%, 08h,14h,16h); Ct (x9, max 100%, 10h,12h,14h,16h)"
+2025-10-15;Ac,Ct;"Ac (x7, max 100%, 08h,16h,18h); Ct (x10, max 100%, 10h,12h,14h,16h)"
+2025-10-16;Ac,Ct;"Ac (x11, max 100%, 08h,14h,16h,18h); Ct (x9, max 100%, 10h,12h,14h)"
+2025-10-17;Ac,Ct;"Ac (x9, max 100%, 08h,14h,16h,18h); Ct (x8, max 100%, 10h,12h,14h)"
+2025-10-18;Ac,Ct;"Ac (x3, max 100%, 08h); Ct (x13, max 100%, 10h,12h,14h,16h,18h)"
+2025-10-19;Ac;Ac (x24, max 100%, 08h,10h,12h,14h,16h,18h)
+2025-10-20;Ac,Ct;"Ac (x32, max 97%, 10h,12h,14h,16h); Ct (x2, max 98%, 08h)"
+2025-10-21;Ac,Ct;"Ac (x19, max 98%, 12h,14h,16h); Ct (x6, max 99%, 08h)"
+2025-10-22;Ac,Ct;"Ac (x26, max 100%, 10h,12h,14h,16h); Ct (x2, max 99%, 18h)"
+2025-10-23;Ac;Ac (x14, max 98%, 10h,12h,14h,16h)
+2025-10-24;Ac,Ct;"Ac (x16, max 99%, 10h,12h,14h,16h); Ct (x1, max 96%, 08h)"
+2025-10-25;Ac,Ct;"Ac (x9, max 99%, 10h,12h,14h); Ct (x1, max 95%, 18h)"
+2025-10-26;Ac;Ac (x11, max 98%, 10h,12h,14h)
+2025-10-27;Ac;Ac (x1, max 96%, 14h)
+2025-10-28;Ct,Sc;"Ct (x5, max 99%, 12h,14h); Sc (x1, max 99%, 10h)"
+2025-10-29;Ac;Ac (x18, max 100%, 08h,10h,12h,14h,16h)
+2025-10-30;Ac,Ct;"Ac (x3, max 98%, 08h,10h,16h); Ct (x5, max 99%, 10h,12h,14h)"
+2025-10-31;Ac,Cs,Ct,Sc;"Ac (x20, max 100%, 08h,10h,12h,14h,16h); Cs (x5, max 99%, 18h); Ct (x4, max 100%, 18h); Sc (x3, max 99%, 10h,14h)"
+2025-11-01;Ac,Ct;"Ac (x13, max 100%, 08h,10h,12h,14h,16h); Ct (x4, max 100%, 18h)"
+2025-11-02;Ac;Ac (x3, max 97%, 14h,16h)
+2025-11-03;Ct;Ct (x3, max 100%, 08h,10h,14h)
+2025-11-04;Ct;Ct (x7, max 100%, 08h,10h,12h,14h,18h)
+2025-11-05;Ac,Cs;"Ac (x8, max 100%, 08h,16h,18h); Cs (x1, max 97%, 18h)"
+2025-11-06;Ac,Cs,Sc;"Ac (x13, max 100%, 08h,10h,12h,14h,16h); Cs (x1, max 100%, 18h); Sc (x3, max 100%, 18h)"
+2025-11-07;Ac,Ct,Sc;"Ac (x11, max 100%, 08h,10h,12h,14h); Ct (x1, max 97%, 16h); Sc (x1, max 96%, 12h)"
+2025-11-08;Ac,Cs,Ct;"Ac (x2, max 99%, 08h,16h); Cs (x1, max 98%, 18h); Ct (x6, max 100%, 08h,10h,12h,14h)"
+2025-11-09;Ct;Ct (x5, max 100%, 08h,10h,12h)
+2025-11-10;Ac,Cs,Sc;"Ac (x21, max 100%, 08h,10h,12h,14h,16h,18h); Cs (x5, max 99%, 18h); Sc (x1, max 100%, 14h)"
+2025-11-11;Ac,Cs,Sc;"Ac (x9, max 100%, 08h,10h,12h,14h,16h); Cs (x1, max 97%, 18h); Sc (x2, max 97%, 14h)"
+2025-11-12;Ac,Cs,Sc;"Ac (x15, max 99%, 08h,10h,12h,14h,16h,18h); Cs (x5, max 99%, 18h); Sc (x1, max 98%, 10h)"
+2025-11-13;Ac,Cs;"Ac (x15, max 100%, 08h,10h,12h,14h,16h,18h); Cs (x5, max 99%, 18h)"
+2025-11-14;Ac,Cs;"Ac (x22, max 100%, 08h,10h,12h,14h,16h); Cs (x1, max 95%, 18h)"
+2025-11-15;Ac,Cs,Sc;"Ac (x17, max 97%, 10h,12h,14h); Cs (x2, max 98%, 18h); Sc (x1, max 100%, 18h)"
+2025-11-16;Ac;Ac (x17, max 97%, 10h,12h,14h)
+2025-11-17;Ac;Ac (x19, max 99%, 10h,12h,14h,16h,18h)
+2025-11-18;Ac,Cs,Ct;"Ac (x1, max 97%, 08h); Cs (x1, max 96%, 18h); Ct (x2, max 96%, 08h,10h)"
+2025-11-19;Ac,Ct;"Ac (x11, max 100%, 08h,12h,14h,16h,18h); Ct (x6, max 100%, 10h,12h,18h)"
+2025-11-20;Ac,Cs,Ct,Sc;"Ac (x7, max 98%, 08h,12h,14h); Cs (x3, max 97%, 18h); Ct (x2, max 99%, 16h); Sc (x1, max 99%, 18h)"
+2025-11-21;Ac,Cs,Ct;"Ac (x6, max 100%, 10h,12h,16h,18h); Cs (x4, max 98%, 18h); Ct (x3, max 99%, 08h,10h)"
+2025-11-22;Ct;Ct (x4, max 97%, 08h,10h,16h)
+2025-11-23;Ac,Ct;"Ac (x24, max 98%, 10h,12h,14h); Ct (x6, max 100%, 08h,16h)"
+2025-11-25;Ac;Ac (x20, max 98%, 12h,14h,16h,18h)
+2025-11-26;Ac,Cs;"Ac (x13, max 100%, 10h,12h,14h,16h,18h); Cs (x2, max 96%, 18h)"
+2025-11-27;Ac,Ct;"Ac (x2, max 99%, 18h); Ct (x2, max 98%, 10h,12h)"
+2025-11-28;Ac,Cs,Ct;"Ac (x8, max 100%, 08h,14h,16h); Cs (x1, max 96%, 14h); Ct (x2, max 99%, 10h,12h)"
+2025-11-29;Ac,Ct;"Ac (x3, max 100%, 08h,14h,16h); Ct (x1, max 99%, 10h)"
+2025-11-30;Ac,Cs,Ct,Sc;"Ac (x7, max 100%, 08h,10h,12h,14h); Cs (x1, max 98%, 08h); Ct (x1, max 95%, 16h); Sc (x2, max 99%, 08h)"
+2025-12-01;Ac,Ct;"Ac (x4, max 100%, 14h,16h); Ct (x2, max 99%, 08h,10h)"
+2025-12-02;Ac,Ct,Sc;"Ac (x11, max 100%, 08h,10h,12h,14h); Ct (x1, max 96%, 16h); Sc (x2, max 98%, 12h,14h)"
+2025-12-04;Ac,Cs,Ct;"Ac (x4, max 100%, 12h,16h); Cs (x1, max 97%, 08h); Ct (x8, max 100%, 08h,14h,16h)"
+2025-12-05;Ct;Ct (x1, max 98%, 10h)
+2025-12-06;Ac,Ct,Sc;"Ac (x12, max 100%, 10h,12h,14h,16h); Ct (x6, max 99%, 08h,16h); Sc (x2, max 100%, 14h,16h)"
+2025-12-07;Ac,Ct;"Ac (x6, max 97%, 10h,12h); Ct (x3, max 99%, 08h,16h)"
+2025-12-08;Ac,Ct;"Ac (x1, max 97%, 08h); Ct (x6, max 99%, 08h,10h,12h,18h)"
+2025-12-09;Ac,Ct;"Ac (x1, max 96%, 08h); Ct (x1, max 96%, 10h)"
+2025-12-10;Ac,Ct;"Ac (x9, max 100%, 08h,10h,14h,16h); Ct (x5, max 100%, 14h,18h)"
+2025-12-11;Ac,Cs,Ct;"Ac (x16, max 100%, 08h,10h,12h,14h,16h); Cs (x2, max 98%, 18h); Ct (x3, max 100%, 10h,14h)"
+2025-12-12;Ac,Ct;"Ac (x2, max 96%, 08h); Ct (x1, max 97%, 10h)"
+2025-12-13;Ac,Ct;"Ac (x1, max 98%, 08h); Ct (x2, max 98%, 10h,14h)"
+2025-12-14;Ac,Cs,Ct;"Ac (x3, max 98%, 08h); Cs (x2, max 97%, 18h); Ct (x5, max 97%, 10h,14h,16h,18h)"
+2025-12-15;Ac,Cs,Ct,Sc;"Ac (x7, max 100%, 10h,12h,14h,16h,18h); Cs (x3, max 97%, 14h,18h); Ct (x2, max 98%, 08h); Sc (x1, max 100%, 16h)"
+2025-12-16;Ac,As,Cs;"Ac (x7, max 100%, 14h,18h); As (x1, max 99%, 18h); Cs (x1, max 100%, 08h)"
+2025-12-17;Ac,Cs,Ct,Sc;"Ac (x9, max 100%, 10h,12h,14h,18h); Cs (x2, max 99%, 08h,16h); Ct (x2, max 99%, 08h); Sc (x2, max 100%, 08h)"
+2025-12-18;Ac,Cs,Ct;"Ac (x6, max 100%, 14h,16h,18h); Cs (x1, max 97%, 16h); Ct (x3, max 100%, 10h,14h,16h)"
+2025-12-19;Ac;Ac (x5, max 98%, 08h,12h)
+2025-12-20;Ac;Ac (x12, max 100%, 10h,12h,14h)
+2025-12-21;Ac,Ct;"Ac (x12, max 100%, 08h,10h,12h,14h); Ct (x1, max 100%, 08h)"
+2025-12-22;Ac,Ct,Sc;"Ac (x7, max 100%, 12h,14h,18h); Ct (x1, max 95%, 08h); Sc (x2, max 97%, 12h,14h)"
+2025-12-23;Ac,Ct,Sc;"Ac (x10, max 99%, 10h,12h,14h); Ct (x1, max 97%, 08h); Sc (x1, max 100%, 14h)"
+2025-12-24;Ac,Ct,Sc;"Ac (x1, max 99%, 10h); Ct (x9, max 100%, 08h,12h,14h); Sc (x1, max 98%, 08h)"
+2025-12-25;Ac,Cs,Ct;"Ac (x5, max 100%, 08h,12h,14h,16h); Cs (x1, max 98%, 18h); Ct (x5, max 99%, 08h,10h,14h)"
+2025-12-26;Ac,Ct;"Ac (x1, max 95%, 10h); Ct (x5, max 100%, 08h,12h)"
+2025-12-27;Ct;Ct (x4, max 98%, 08h,10h,12h)
+2025-12-28;Ac,Ct;"Ac (x1, max 96%, 08h); Ct (x1, max 97%, 12h)"
+2025-12-29;Ac,Ct;"Ac (x1, max 97%, 08h); Ct (x1, max 96%, 12h)"
+2025-12-30;Ct;Ct (x3, max 97%, 10h,12h)
+2025-12-31;Ct;Ct (x2, max 95%, 10h,12h)
+2026-01-01;Ac,Cs,Ct;"Ac (x7, max 100%, 12h,14h,16h); Cs (x3, max 96%, 18h); Ct (x2, max 98%, 10h)"
+2026-01-02;Ac,Cs,Ct;"Ac (x2, max 99%, 14h,18h); Cs (x2, max 99%, 08h,18h); Ct (x2, max 97%, 10h,16h)"
+2026-01-03;Ac,Cs,Ct,Sc;"Ac (x3, max 100%, 12h,14h,16h); Cs (x2, max 100%, 08h,18h); Ct (x1, max 98%, 10h); Sc (x2, max 98%, 08h,18h)"
+2026-01-04;Ac,Ct;"Ac (x1, max 99%, 08h); Ct (x8, max 100%, 10h,12h,14h)"
+2026-01-05;Ac,Cs,Ct;"Ac (x3, max 100%, 08h,10h,14h); Cs (x2, max 97%, 08h,18h); Ct (x10, max 100%, 08h,10h,12h,14h)"
+2026-01-06;Ct;Ct (x8, max 99%, 08h,10h,12h,14h)
+2026-01-07;Ac,Ct;"Ac (x1, max 97%, 14h); Ct (x6, max 100%, 08h,10h,12h,14h,16h)"
+2026-01-08;Ac,Cs,Ct;"Ac (x5, max 97%, 10h,12h,14h); Cs (x3, max 95%, 18h); Ct (x3, max 100%, 16h)"
+2026-01-09;Ac,Cs;"Ac (x1, max 96%, 12h); Cs (x1, max 95%, 18h)"
+2026-01-10;Ac,Ct;"Ac (x9, max 100%, 12h,14h,16h); Ct (x2, max 97%, 08h)"
+2026-01-11;Ac,Cs,Ct;"Ac (x7, max 99%, 12h,14h,16h,18h); Cs (x3, max 98%, 18h); Ct (x3, max 99%, 08h)"
+2026-01-12;Ac,Cs,Ct;"Ac (x13, max 100%, 10h,12h,14h,16h); Cs (x2, max 96%, 18h); Ct (x3, max 100%, 18h)"
+2026-01-13;Ac,Cs,Ct,Sc;"Ac (x6, max 100%, 10h,14h,16h); Cs (x4, max 97%, 18h); Ct (x4, max 100%, 08h); Sc (x1, max 97%, 16h)"
+2026-01-14;Ac,Cs,Ct;"Ac (x13, max 99%, 08h,10h,12h,14h,16h,18h); Cs (x3, max 97%, 16h,18h); Ct (x4, max 100%, 08h,12h,16h)"
+2026-01-15;Ac,Cs,Ct;"Ac (x6, max 100%, 12h,14h,16h); Cs (x1, max 96%, 18h); Ct (x2, max 97%, 08h)"
+2026-01-16;Ac,Ct,Sc;"Ac (x4, max 96%, 08h,12h,14h); Ct (x5, max 100%, 08h,10h,18h); Sc (x1, max 99%, 08h)"
+2026-01-17;Ac;Ac (x8, max 98%, 10h,14h,16h)
+2026-01-18;Ac,Cs,Ct;"Ac (x20, max 97%, 10h,12h,14h,16h); Cs (x3, max 97%, 08h,18h); Ct (x2, max 100%, 18h)"
+2026-01-19;Ac,Ct,Sc;"Ac (x9, max 100%, 10h,12h,14h); Ct (x1, max 98%, 18h); Sc (x2, max 99%, 10h,16h)"
+2026-01-20;Ac,Cs,Ct,Sc;"Ac (x6, max 99%, 08h,10h,14h,16h); Cs (x2, max 96%, 18h); Ct (x2, max 98%, 08h); Sc (x1, max 96%, 18h)"
+2026-01-21;Ac,Cs,Ct,Sc;"Ac (x11, max 100%, 08h,10h,12h,14h,16h); Cs (x1, max 96%, 18h); Ct (x1, max 98%, 08h); Sc (x2, max 96%, 18h)"
+2026-01-22;Ac;Ac (x7, max 96%, 12h,16h,18h)
+2026-01-23;Ac;Ac (x13, max 100%, 08h,10h,12h,14h)
+2026-01-24;Ac,Ct,Sc;"Ac (x10, max 100%, 08h,10h,12h,14h); Ct (x1, max 96%, 12h); Sc (x4, max 100%, 10h,14h)"
+2026-01-25;Ac,Cs,Ct;"Ac (x10, max 97%, 10h,12h,14h); Cs (x2, max 95%, 18h); Ct (x1, max 97%, 18h)"
+2026-01-26;Ac,Ct,Sc;"Ac (x2, max 96%, 08h,16h); Ct (x5, max 100%, 10h,12h); Sc (x1, max 100%, 18h)"
+2026-01-27;Ac,Ct;"Ac (x7, max 99%, 10h,12h); Ct (x2, max 100%, 08h)"
+2026-01-28;Ac,Sc;"Ac (x2, max 98%, 14h,16h); Sc (x1, max 96%, 16h)"
+2026-01-29;Ac,Ct;"Ac (x1, max 98%, 18h); Ct (x4, max 98%, 10h,12h,14h)"
+2026-01-30;Ac,Ct;"Ac (x11, max 99%, 12h,14h,16h); Ct (x1, max 100%, 18h)"
+2026-01-31;Ac,Cs,Ct,Sc;"Ac (x8, max 100%, 10h,12h,14h,16h); Cs (x3, max 99%, 18h); Ct (x3, max 100%, 08h,12h); Sc (x1, max 100%, 18h)"
+2026-02-01;Ac,Ct;"Ac (x6, max 99%, 10h,14h,16h); Ct (x5, max 100%, 10h,12h,14h,18h)"
+2026-02-02;Ac,Ct;"Ac (x2, max 100%, 12h,14h); Ct (x2, max 99%, 12h)"
+2026-02-03;Ac,Ct;"Ac (x9, max 100%, 12h,14h,16h,18h); Ct (x1, max 97%, 14h)"
+2026-02-04;Ac,Cs;"Ac (x7, max 100%, 14h,16h,18h); Cs (x3, max 100%, 08h)"
+2026-02-05;Ac,Ct,Sc;"Ac (x14, max 99%, 08h,12h,16h); Ct (x2, max 99%, 18h); Sc (x1, max 95%, 14h)"
+2026-02-06;Ac,Ct;"Ac (x11, max 98%, 12h,14h,16h); Ct (x3, max 100%, 18h)"
+2026-02-07;Ac;Ac (x7, max 100%, 08h,10h,12h,14h,16h)
+2026-02-08;Ac,Ct,Sc;"Ac (x2, max 99%, 14h); Ct (x4, max 100%, 08h,14h,18h); Sc (x3, max 99%, 10h,12h,14h)"
+2026-02-09;Ac,Ct;"Ac (x16, max 100%, 08h,12h,14h,16h); Ct (x1, max 97%, 18h)"
+2026-02-10;Ac;Ac (x5, max 98%, 12h,14h)
+2026-02-11;Ac,Cs,Ct;"Ac (x6, max 96%, 12h,14h,16h); Cs (x1, max 96%, 18h); Ct (x2, max 98%, 08h)"
+2026-02-12;Ac;Ac (x5, max 97%, 14h)
+2026-02-13;Ac,Sc;"Ac (x2, max 100%, 10h,12h); Sc (x1, max 97%, 12h)"
+2026-02-14;Ac,Cs,Ct;"Ac (x9, max 99%, 12h,14h,16h); Cs (x1, max 97%, 08h); Ct (x2, max 100%, 18h)"
+2026-02-15;Ac,Ct;"Ac (x6, max 100%, 12h,14h,16h); Ct (x2, max 97%, 08h,14h)"
+2026-02-16;Ct;Ct (x2, max 100%, 08h)
+2026-02-17;Ac,Ct;"Ac (x6, max 97%, 14h,16h); Ct (x2, max 98%, 08h,18h)"
+2026-02-18;Ac;Ac (x14, max 98%, 10h,12h,14h,16h)
+2026-02-19;Ac;Ac (x4, max 98%, 12h,14h,16h)
+2026-02-20;Ac;Ac (x11, max 98%, 08h,10h,12h,14h,16h)
+2026-02-21;Ac,Ct;"Ac (x11, max 100%, 10h,12h,14h,16h,18h); Ct (x6, max 100%, 08h,10h)"
+2026-02-22;Ac,Cs;"Ac (x10, max 100%, 08h,10h,12h,14h,16h); Cs (x3, max 99%, 18h)"
+2026-02-23;Ac,Cs,Ct;"Ac (x6, max 99%, 08h,14h,16h,18h); Cs (x2, max 99%, 14h); Ct (x6, max 100%, 10h,12h,14h)"
+2026-02-24;Ac,Cs,Ct;"Ac (x5, max 100%, 08h,14h,16h,18h); Cs (x1, max 98%, 18h); Ct (x2, max 97%, 08h,12h)"
+2026-02-25;Ac,Ct;"Ac (x3, max 100%, 18h); Ct (x6, max 99%, 08h,10h,12h,14h,16h)"
+2026-02-26;Ac,Ct;"Ac (x3, max 100%, 18h); Ct (x7, max 100%, 08h,10h,12h,14h)"
+2026-02-27;Ac,Ct;"Ac (x2, max 99%, 16h,18h); Ct (x7, max 100%, 08h,10h,12h,14h)"
+2026-02-28;Ac,Cs,Ct,Sc;"Ac (x15, max 100%, 08h,10h,14h,16h,18h); Cs (x3, max 99%, 08h); Ct (x1, max 100%, 14h); Sc (x1, max 100%, 18h)"
+2026-03-01;Ac,Cs;"Ac (x14, max 99%, 08h,10h,12h,14h,16h); Cs (x1, max 99%, 08h)"
+2026-03-02;Ac,Ct;"Ac (x2, max 95%, 16h,18h); Ct (x9, max 100%, 08h,10h,12h,14h,16h)"
+2026-03-03;Ac,Cs,Ct;"Ac (x4, max 99%, 12h,16h); Cs (x1, max 99%, 08h); Ct (x6, max 100%, 08h,18h)"
+2026-03-04;Ac;Ac (x7, max 100%, 08h,10h,12h,16h,18h)
+2026-03-05;Ac;Ac (x18, max 100%, 08h,10h,12h,14h,16h)
+2026-03-06;Ac,Ct;"Ac (x13, max 99%, 08h,10h,12h,14h,16h); Ct (x2, max 98%, 18h)"
+2026-03-07;Ac,Cs;"Ac (x6, max 99%, 10h,12h,14h); Cs (x1, max 96%, 08h)"
+2026-03-08;Ac,Ct;"Ac (x5, max 99%, 10h,16h,18h); Ct (x3, max 100%, 12h,14h)"
+2026-03-09;Ac,Sc;"Ac (x16, max 100%, 08h,10h,12h,14h,16h); Sc (x2, max 96%, 10h,18h)"
+2026-03-10;Ac,Ct;"Ac (x22, max 99%, 10h,12h,14h,16h,18h); Ct (x1, max 98%, 18h)"
+2026-03-11;Ac;Ac (x34, max 98%, 10h,12h,14h,16h,18h)
+2026-03-12;Ac,Ct;"Ac (x2, max 100%, 18h); Ct (x7, max 100%, 08h,10h,12h,14h)"
+2026-03-13;Ac,Ct;"Ac (x10, max 100%, 14h,16h,18h); Ct (x5, max 100%, 08h,10h,12h)"
+2026-03-14;Ac;Ac (x7, max 97%, 12h,14h,16h)
+2026-03-15;Ac,Ct;"Ac (x12, max 99%, 08h,10h,12h,14h,16h); Ct (x9, max 100%, 10h,12h,18h)"
+2026-03-16;Ac,Ct;"Ac (x2, max 95%, 12h); Ct (x6, max 100%, 08h,10h,14h)"
+2026-03-17;Ac,Ct;"Ac (x5, max 100%, 08h,10h,16h,18h); Ct (x2, max 98%, 12h,14h)"
+2026-03-18;Ac,Cb,Ct;"Ac (x11, max 99%, 12h,14h,16h,18h); Cb (x1, max 97%, 16h); Ct (x5, max 100%, 08h,10h,12h,18h)"
+2026-03-19;Ac,Ct;"Ac (x1, max 96%, 18h); Ct (x9, max 100%, 08h,10h,12h,14h,16h)"
+2026-03-20;Ct;Ct (x12, max 100%, 08h,10h,12h,14h,16h)
+2026-03-21;Ac,Ct;"Ac (x19, max 99%, 14h,16h,18h); Ct (x13, max 100%, 08h,10h,12h)"
+2026-03-22;Ac,Cs,Ct;"Ac (x7, max 96%, 10h,12h,14h,16h); Cs (x1, max 98%, 18h); Ct (x1, max 98%, 18h)"
+2026-03-23;Ct;Ct (x10, max 100%, 08h,10h,12h,14h,16h)
+2026-03-24;Ac,Ct;"Ac (x5, max 100%, 14h,16h,18h); Ct (x2, max 97%, 08h)"
+2026-03-25;Ac,Ct;"Ac (x21, max 98%, 12h,14h,16h,18h); Ct (x3, max 99%, 08h)"
+2026-03-26;Ac;Ac (x32, max 99%, 10h,12h,14h,16h,18h)
+2026-03-27;Ct;Ct (x14, max 100%, 08h,10h,12h,14h,16h,18h)
+2026-03-28;Ac,Cs,Ct;"Ac (x17, max 100%, 08h,10h,12h,14h,16h); Cs (x1, max 97%, 08h); Ct (x1, max 96%, 18h)"
+2026-03-29;Ac,Cs,Ct;"Ac (x2, max 98%, 10h); Cs (x1, max 98%, 10h); Ct (x7, max 100%, 12h,16h,18h)"
+2026-03-30;Ac,Ct;"Ac (x29, max 100%, 10h,12h,14h,16h); Ct (x2, max 98%, 08h)"
+2026-03-31;Ac,Ct;"Ac (x13, max 99%, 08h,16h,18h); Ct (x9, max 99%, 10h,12h)"
+2026-04-01;Ct;Ct (x21, max 100%, 08h,10h,12h,14h,16h,18h)
+2026-04-02;Ac,Ct;"Ac (x1, max 96%, 18h); Ct (x17, max 100%, 08h,10h,12h,14h,16h,18h)"
+2026-04-03;Ct;Ct (x8, max 100%, 08h,10h,12h,16h,18h)
+2026-04-04;Ct;Ct (x8, max 100%, 08h,10h,12h,16h,18h)
+2026-04-05;Ac,Ct,Sc;"Ac (x8, max 99%, 08h,10h,16h,18h); Ct (x8, max 100%, 10h,12h,14h,16h); Sc (x1, max 99%, 08h)"
+2026-04-06;Ac,Ct;"Ac (x3, max 99%, 08h,18h); Ct (x19, max 100%, 10h,12h,14h,16h)"
+2026-04-07;Ct;Ct (x16, max 100%, 08h,10h,12h,14h,16h,18h)
+2026-04-08;Ct;Ct (x11, max 100%, 08h,10h,12h,16h,18h)
+2026-04-09;Ct;Ct (x10, max 100%, 08h,10h,16h,18h)
+2026-04-10;Ac;Ac (x6, max 99%, 10h,12h,14h,18h)
+2026-04-11;Ac,Ct;"Ac (x8, max 99%, 08h,16h,18h); Ct (x5, max 99%, 08h,10h,12h)"
+2026-04-12;Ac;Ac (x18, max 98%, 08h,16h,18h)
+2026-04-13;Ac;Ac (x36, max 98%, 10h,12h,14h,16h,18h)
+2026-04-14;Ac,Ct;"Ac (x1, max 98%, 18h); Ct (x10, max 99%, 08h,10h,12h,14h,16h)"
+2026-04-15;Ct;Ct (x16, max 100%, 08h,10h,12h,16h,18h)
+2026-04-16;Ac,Ct;"Ac (x1, max 96%, 18h); Ct (x7, max 100%, 08h,10h,18h)"
+2026-04-17;Ac,Ct;"Ac (x5, max 99%, 08h,10h,12h,16h); Ct (x7, max 100%, 08h,14h,18h)"
+2026-04-18;Ac,Ct;"Ac (x2, max 99%, 08h,18h); Ct (x15, max 100%, 08h,10h,12h,14h,16h,18h)"
+2026-04-19;Ac,Ct;"Ac (x27, max 100%, 08h,10h,12h,14h,16h,18h); Ct (x6, max 100%, 16h,18h)"
+2026-04-20;Ac,Ct;"Ac (x4, max 99%, 16h,18h); Ct (x5, max 100%, 08h,10h)"
+2026-04-21;Ct;Ct (x10, max 100%, 08h,10h,16h)
+2026-04-22;Ac,Cs,Ct;"Ac (x9, max 100%, 10h,12h,14h,16h,18h); Cs (x1, max 99%, 18h); Ct (x1, max 98%, 16h)"
+2026-04-23;Ct;Ct (x26, max 100%, 08h,10h,12h,14h,16h,18h)
+2026-04-24;Ct;Ct (x9, max 100%, 08h,10h,16h,18h)
+2026-04-25;Ct;Ct (x10, max 100%, 08h,10h,14h,16h,18h)
+2026-04-26;Ac,Ct,Sc;"Ac (x4, max 100%, 08h,12h,14h,18h); Ct (x6, max 100%, 08h,10h,16h); Sc (x1, max 97%, 10h)"
+2026-04-27;Ac,Ct;"Ac (x4, max 100%, 16h,18h); Ct (x22, max 100%, 08h,10h,12h,14h,16h,18h)"
+2026-04-28;Ac,Ct;"Ac (x26, max 100%, 08h,10h,12h,14h,16h,18h); Ct (x5, max 100%, 08h)"
+2026-04-29;Ac,Ct;"Ac (x11, max 100%, 12h,14h,16h,18h); Ct (x9, max 100%, 08h,10h,12h,14h)"
+2026-04-30;Ac,Ct;"Ac (x29, max 100%, 08h,10h,12h,14h,16h,18h); Ct (x3, max 100%, 08h,10h)"
+2026-05-01;Ac,Ct;"Ac (x18, max 99%, 12h,14h,16h,18h); Ct (x6, max 100%, 08h,10h,12h)"
+2026-05-02;Ac,Cs,Ct;"Ac (x15, max 100%, 10h,12h,14h,16h,18h); Cs (x2, max 99%, 10h,14h); Ct (x4, max 100%, 08h,10h,12h,16h)"
+2026-05-03;Ac,Ct,Sc;"Ac (x30, max 99%, 08h,10h,12h,14h,16h,18h); Ct (x1, max 99%, 08h); Sc (x1, max 100%, 08h)"
+2026-05-04;Ac;Ac (x28, max 98%, 08h,10h,12h,14h)
+2026-05-05;Ac;Ac (x29, max 98%, 08h,10h,12h,16h)
+2026-05-06;Ac,Ct;"Ac (x25, max 98%, 12h,14h,16h,18h); Ct (x3, max 99%, 18h)"
+2026-05-07;Ac,Ct;"Ac (x15, max 99%, 12h,14h,16h,18h); Ct (x10, max 100%, 08h,10h,12h)"
+2026-05-08;Ac,Ct;"Ac (x24, max 100%, 08h,12h,14h,16h); Ct (x4, max 100%, 08h,10h,18h)"
+2026-05-09;Ac,Ct;"Ac (x16, max 100%, 08h,12h,14h,16h,18h); Ct (x1, max 100%, 10h)"
+2026-05-10;Ac;Ac (x8, max 99%, 08h,10h,12h,14h,16h,18h)
+2026-05-11;Ac,Ct;"Ac (x7, max 99%, 10h,16h,18h); Ct (x3, max 100%, 08h)"
+2026-05-12;Ac,Ct,Sc;"Ac (x9, max 99%, 10h,12h,14h); Ct (x7, max 100%, 08h,16h,18h); Sc (x1, max 95%, 10h)"
+2026-05-13;Ac,Ct;"Ac (x12, max 98%, 08h,10h,12h); Ct (x13, max 100%, 12h,14h,16h,18h)"
+2026-05-14;Ac;Ac (x21, max 98%, 10h,12h,14h,16h)
